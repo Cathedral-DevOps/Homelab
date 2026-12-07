@@ -13,7 +13,7 @@
 .logo {
     color: rgb(0, 0, 0);
     font-size: 32px;
-    font-weight: semi-bold;
+    font-weight: 600;
     opacity: 78%;
     text-decoration: none;
     margin-top: 20px;
@@ -39,10 +39,15 @@
 
 }
 
-.hero-image-container {
+.hero, .mission{
+    display: block;
+    overflow: auto;
+}
+
+.hero-image-container, .mission-image-container {
     position: relative;
     width: 100%;
-    display: inline-block;
+    display: block;
 }
 .hero-image-container img {
     width: 100%;
@@ -70,4 +75,107 @@
     text-shadow: 2px 2px 6px rgba(0,0,0,0.3);
 }
 
+.mission-overlay{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
 
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+
+.mission-image-container img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.missionText {
+
+   
+    /* At Cathedral Labs, we want to develop software to solve issues around the world. We want to support those in need, help small businesses, power warehouses, and simplify web infrastructure for large organizations. */
+    /*
+    position: absolute;
+    width: 867px;
+    height: 72px;*/
+
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 24px;
+    text-align: center;
+
+    color: rgba(255, 255, 255, 0.68);
+
+
+
+}
+.toptext{
+    position: absolute;
+    width: 231px;
+    top: -90px;
+    left: 35%;
+    text-align: center;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 48px;
+
+    color: #FFFFFF;
+}
+
+.main  {
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    gap: 50px;
+    margin: 60px auto;
+    padding: 0 20px;
+    max-width: 100%;
+}
+.main img {
+    align-items: right;
+    justify-content: right;
+    text-align: right;
+    display: flex;
+    padding: 25px;
+    flex: 1;
+    width: 65%;
+}
+.text-box {
+    flex: 1;
+    display: flex;
+    text-align: left;
+}
+.text-box h1 {
+        /* About Us */
+    
+    
+   
+    padding: 25px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 44px;
+    /* identical to box height */
+
+    color: #000000;
+}
+.text-box p {
+        /* My name is Mathew and it has always been my dream to start a Catholic Software engineering company. This is the realization of that effort - a group that works together in God’s name to fix the issues around the world with creative solutions; people who actually get stuff done. So far, I have used this site as a portfolio for all my projects - so feel free to explore! */
+
+    
+    padding: 25px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 24px;
+    color: #000000;
+
+
+}

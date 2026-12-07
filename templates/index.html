@@ -30,11 +30,38 @@
             <li><a href="#">Products</a></li>
         </ul>
     </nav>
-    <hero>
+    <hero class="hero">
         <div class="hero-image-container">
             <img src="{{ url_for('static', filename='images/hero.jpg') }}" alt="Cathedral Labs Logo" class="hero-image">
             <div class="heroText">better apps for better living</div>
         </div>
     </hero>
+    <mission class="mission">
+        <div class="mission-image-container">
+            <img src="{{ url_for('static', filename='images/sec2.jpg') }}" alt="Mission Image" class="mission-image">
+            <div class="mission-overlay">
+                <h1 class="toptext">Our Mission</h1>
+                <p class="missionText">At Cathedral Labs, we want to develop software to solve issues around the world. We want to support those in need, help small businesses, power warehouses, and simplify web infrastructure for large organizations.</p>
+            </div>
+        </div>
+    </mission>
+    <about-me class="mission">
+        <div class="main">
+            <div class="text-box">
+                <h1>About Me</h1>
+                <p>My name is Mathew and it has always been my dream to start a Catholic Software engineering company. This is the realization of that effort - a group that works together in God’s name to fix the issues around the world with creative solutions; people who actually get stuff done. So far, I have used this site as a portfolio for all my projects - so feel free to explore!</p>
+            </div>
+            <img src="{{ url_for('static', filename='images/abtme.jpg') }}" alt="About Us" class="about-image">
+        </div>
+    </about-me>
+    <contact-me class="mission">
+        <div class="main-contact">
+            <div class="text-box">
+                <h1>Contact Me</h1>
+                <p>Feel free to reach out to me through the contact information below.</p>
+                
+            </div>
+        </div>
+    </contact-me>
 </body>
 </html>
